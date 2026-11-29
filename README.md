@@ -1,3 +1,28 @@
+> **Ovia Inc fork reference:** This repository is a fork of [NVIDIA/dcgm-exporter](https://github.com/NVIDIA/dcgm-exporter), kept by Ovia Inc Studio Lab. Upstream credit: DCGM Exporter is an NVIDIA project, released under the Apache License 2.0, preserved in this fork. Ovia modifications at the fork point: this reference note and the Ovia section below only; the code stands unchanged from the fork point until a later commit says otherwise.
+
+# DCGM Exporter, on the OVIA shelf
+
+![Ovia Inc — DCGM Exporter logo, from the upstream project assets](assets/logo.svg)
+
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+
+DCGM Exporter sits on the OVIA inference shelf as the pipe between the hardware witness and the observability stack: it gathers NVIDIA GPU telemetry through DCGM and exposes it for Prometheus, so the health and performance numbers the hardware reports land on the dashboards and alerts an operations team actually watches. Forked beside DCGM itself, it completes that layer of the stack: DCGM measures, the exporter publishes, and the layers above, Triton executing and KServe orchestrating, get judged against ground truth.
+
+## Story
+
+The fork enters the collection as the second half of the DCGM seat. Telemetry that never reaches the monitoring stack might as well not exist, and this small exporter is the piece that carries GPU truth into Prometheus, where it can page someone at 3 AM. It was named in DCGM's own documentation as the Kubernetes integration path, so the shelf takes the pair together, the witness and its voice.
+
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines. DCGM Exporter figure sur l'étagère d'inférence d'OVIA comme le tuyau entre le témoin matériel et la pile d'observabilité : il recueille la télémétrie des GPU NVIDIA via DCGM et l'expose pour Prometheus, pour que les chiffres de santé du matériel arrivent aux tableaux de bord et aux alertes.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio. DCGM Exporter está en el estante de inferencia de OVIA como el conducto entre el testigo del hardware y la pila de observabilidad: recoge la telemetría de las GPU NVIDIA mediante DCGM y la expone para Prometheus, para que las cifras de salud del hardware lleguen a los paneles y las alertas.
+
+
 <div align="center">
 
 <img src="assets/logo.svg" alt="DCGM Exporter logo" width="180" />
