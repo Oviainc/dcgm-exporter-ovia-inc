@@ -6,7 +6,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 DCGM Exporter sits on the OVIA inference shelf as the pipe between the hardware witness and the observability stack: it gathers NVIDIA GPU telemetry through DCGM and exposes it for Prometheus, so the health and performance numbers the hardware reports land on the dashboards and alerts an operations team actually watches. Forked beside DCGM itself, it completes that layer of the stack: DCGM measures, the exporter publishes, and the layers above, Triton executing and KServe orchestrating, get judged against ground truth.
 
